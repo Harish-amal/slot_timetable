@@ -173,9 +173,9 @@ python manage.py runserver
 ```
 
 ## OUTPUT
-<img width="1901" height="347" alt="image" src="https://github.com/user-attachments/assets/6c14f590-c679-4325-8762-5eecd2236b93" />
-<img width="1901" height="937" alt="image" src="https://github.com/user-attachments/assets/70a0275f-b149-47df-8e60-505ee83d8ed3" />
 
+<img width="1901" height="937" alt="image" src="https://github.com/user-attachments/assets/70a0275f-b149-47df-8e60-505ee83d8ed3" />
+<img width="1901" height="347" alt="image" src="https://github.com/user-attachments/assets/6c14f590-c679-4325-8762-5eecd2236b93" />
 
 
 ## RESULT
